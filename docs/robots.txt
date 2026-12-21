@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://neodam.github.io/neofall/sitemap.xml
